@@ -1,0 +1,5 @@
+#define BLYNK_TEMPLATE_ID   "xxx"
+#define BLYNK_TEMPLATE_NAME "Monitoring"
+#define BLYNK_AUTH_TOKEN    "xxx"
+#define WIFI_SSID           "xxx"
+#define WIFI_PASSWORD       "xxx"
